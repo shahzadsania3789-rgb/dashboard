@@ -26,7 +26,7 @@ const statsData = [
 ];
 
 const BarChart = ({ data }:{data:number[]}) => (
-  <div className="flex items-end justify-between h-24 gap-2 px-0 py-0">
+  <div className="flex items-end justify-between h-24 gap-2 px-0 py-0 overflow:hidden">
     {data.map((h, i) => (
       <div key={i} className="flex flex-col items-center gap-0">
         <div 

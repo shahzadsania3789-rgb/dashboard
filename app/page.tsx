@@ -9,7 +9,7 @@ import BarGraphs from '../components/home-page/BarGraphs'
 
 export default function Page() {
   return ( 
-    <div className="flex w-full h-1373 min-h-screen bg-gray-50 overflow-hidden">
+    <div className="flex w-full min-h-screen bg-gray-50 overflow-hidden box-sizing:border-box height: 100vh">
       
       {/* 1. Sidebar */}
       <div className="w-64 shrink-0">

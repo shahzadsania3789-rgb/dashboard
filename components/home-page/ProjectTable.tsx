@@ -66,7 +66,7 @@ const projects = [
 
 export default function ProjectsTable() {
   return (
-    <div className="w-full bg-white p-8 rounded-2xl border border-slate-100 shadow-sm font-sans">
+    <div className="w-full bg-white p-8 rounded-2xl border border-slate-100 shadow-sm font-sans overflow:hidden">
       <div className="flex justify-between items-center mb-8">
         <div>
           <h2 className="text-xl font-bold text-slate-900">Projects</h2>

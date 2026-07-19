@@ -22,7 +22,7 @@ const formatDollar = ({value}:{value:number}) => `$${(value / 1000).toLocaleStri
 
 export default function BarGraphs() {
   return (
-    <div className="w-full bg-slate-50 p-8 font-sans">
+    <div className="w-full bg-slate-50 p-8 font-sans overflow:hidden">
       <div className="flex flex-row gap-6 justify-center">
         
         {/* Traffic Sources Donut Chart */}

@@ -30,7 +30,7 @@ export default function Dashboard() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
   return (
-    <div className="flex h-screen w-full bg-slate-50 font-sans text-slate-900 overflow-hidden">
+    <div className="flex min-h-screen w-full bg-slate-50 font-sans text-slate-900 overflow-hidden">
       
       {/* Mobile Sidebar Overlay */}
       {isSidebarOpen && (
@@ -41,8 +41,8 @@ export default function Dashboard() {
       )}
 
       {/* Sidebar - Fixed/Hidden on Mobile, Relative on Desktop */}
-      <aside className={`fixed inset-y-0 left-0 z-50 w-64 bg-white border-r border-slate-200 transition-transform duration-300 ease-in-out lg:translate-x-0 lg:relative ${isSidebarOpen ? 'translate-x-0' : '-translate-x-full'}`}>
-        <div className="flex items-center justify-between p-6">
+      <aside className={`fixed inset-y-0 left-0 z-50 w-64 bg-white border-r border-slate-200 transition-transform duration-300 ease-in-out lg:translate-x-0 lg:relative ${isSidebarOpen ? 'translate-x-0' : '-translate-x-full '}`}>
+        <div className="flex-grow items-center justify-between p-6 ">
           <div className="font-bold text-xl text-slate-800">Material Shadcn</div>
           <button className="lg:hidden p-2" onClick={() => setIsSidebarOpen(false)}>
             <X className="w-6 h-6" />
