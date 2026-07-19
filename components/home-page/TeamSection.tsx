@@ -2,8 +2,7 @@ import Image from 'next/image';
 
 export default function BuildAmazingTeams() {
   return (
-    <div className="bg-amber-50 rounded-lg" >
-    <section className="relative w-full h-50 max-w-275  md:h-65.75 overflow-hidden rounded-lg">
+    <section className="relative w-full h-50 max-w-275  md:h-65.75 overflow-hidden rounded-lg bg-amber-50 ">
       
       {/* Background Image */}
       <Image
@@ -14,6 +13,5 @@ export default function BuildAmazingTeams() {
       />
 
     </section>
-    </div>
   );
 }
